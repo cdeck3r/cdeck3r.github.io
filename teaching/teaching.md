@@ -4,26 +4,54 @@ title: Teaching
 ---
 
 <div class="list-filters">
-  <a href="#projects" class="list-filter filter-selected">Projects</a>
-  <a href="#hackathons" class="list-filter">Hackathons</a>
   <a href="#lectures" class="list-filter">Lectures</a>
+  <a href="#projects" class="list-filter filter-selected">Projects</a>
+  <a href="#hackathons" class="list-filter filter-selected">Hackathons</a>  
 </div>
 
 ## Novel Teaching Methods
 
-I am experimenting with various instruments to improve my lectures and learning experience. 
+I teach undergraduate and master’s level courses in computer science, with a focus on digitalization.
+In these courses, I experiment with various approaches and methods to improve both the lectures and the learning experience.
 
+* 2026 - [AI-augmented Studying](/teaching/aistudying/)
+* 2024 - [Students use GPT as their tutor](/teaching/gpttutor/)
 * 2020 - [Method for Rapid Development of online Educational Games by Students](/teaching/edugames/)
 * 2020 - [IoT support for hybrid lectures](/2021-04-17-DBE-IoTHackathon/)
-* 2017 - [Data Driven Lectures (DDL)](/teaching/ddl/)
+* 2017 - [Smart Environment for DDL](/research/se/) 
+* 2017 - [Data Driven Lectures (DDL)](/teaching/ddl/), awared by the [Hochschullehrpreis](/aboutme/) of the Reutlingen University
 
-## Masters Programmes @HHZ
+## Lectures
 
-Lectures on [Digital Business Engineering (DBE)](https://www.hhz.de/master/digital-business-engineering/) and [Digital Business Management (DBM)](http://www.digitalbusinessmaster.de/) take place every term at the HHZ. 
-Some of them are held in our [Smart Environment](/research/se/) for data driven lecturing (DDL).
+Lectures take place every term at the HHZ. In particular, the courses in the DIB bachelor’s degree program and the DBE master’s degree program implement the concept of [AI-supported studying](/teaching/aistudying/) in various forms.
+
+#### Bachelor Program DIB "Digital Business" 
+
+* Mathematics
+* Software Engineering
+* Internet of Things (IoT)
+* ... a few events on the topic of software modeling with state machines
+
+#### Master Program DBE "Digital Business Engineering" 
+
+* Scientific Publishing, [updated in Winter 2026](/teaching/scipub/)
+* Internet of Things (IoT)
+* Applied Machine Learning (AML)
+
+#### Master Program DBM "Digital Business Management" 
+(_offered by the [Knowledge Foundation](https://knowledge-foundation.de/)_)
+* Softwaremanagement
+* Internet of Things (IoT)
+
+#### Masters Program PSE "Professional Software Engineering" 
+(_offered by the [Knowledge Foundation](https://knowledge-foundation.de/)_)
+* Softwaremanagement
+* Internet of Things (IoT)
 
 ## Projects
-Term or two-term projects conducted by students.
+In projects, teams of students work on various topics. They may orginate from Professors' research projects or from companies our institution collaborates with. Projects help in learning a systematic approach to work and the application of scientific methods.
+
+Below is a selection of term or two-term projects conducted by students.
 
 * [Electricity profiLe MOnitoring (ELMO) blog post](http://cdeck3r.com/2019-03-25-WIB-ELMO/) about a distributed energy monitoring system for machinery at the textile design department 
 * [Coding Challenge blog post](/2017-08-03-SCM-DataProduct_CodingChallenge/) about the SCM as a Data Product project
@@ -35,7 +63,7 @@ Term or two-term projects conducted by students.
 * [IoT by Numb3rs](https://github.com/cdeck3r/IoTbyNumb3rs): Student research project investigating plausibility and evolution of IoT infographic figures. 
 
 ## Hackathons
-Results of hackathons conducted in masters programmes SCM and DBM.
+In the IoT courses within the master’s programs, I organized hackathons over several semesters until 2021 and established them as a form of assessment. In the process, various concepts for [smart environments](/research/se/) and [hybrid teaching formats](/2021-04-17-DBE-IoTHackathon/) were tested.
 
 ### Digital Business Engineering (DBE)
 
@@ -101,30 +129,5 @@ Starting from the winter term 2019 the masters program on Services Computing sto
 * [Summary blog post](/2016-12-13-DBM-IoT-Hackathon/) about the IoT Blockchain hackathon (IoT, winter term 2016/17)
     * [IoT and Blockchain](https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki): Making a car's milage performance more transparent using IoT and blockchain technology.
 
-## Lectures
 
-Lectures take place every term at the HHZ and the Reutlingen University. 
-Some of them are organized as [Data Driven Lectures (DDL)](/teaching/ddl/). DDL was awared by the [Hochschullehrpreis](/aboutme/) of the Reutlingen University.
-I also utilize educational quiz games. These were developed by students for students. Have a look on my awared [Method for Rapid Development of online Educational Games by Students](/teaching/edugames/).
-
-#### Masters programme SCM "Services Computing" (HHZ)
-*DDL Type: [Smart Environment](/research/se/)*
-* Internet of Things (IoT)
-
-
-
-#### Masters programme DBM "Digital Business Management" (HHZ)
-
-
-* Softwaremanagement
-* Internet of Things (IoT)
-* Big Data and Analytics 
-
-
-
-#### Bachelor programme "Wirtschaftsinformatik" (Reutlingen University)
-*DDL Type: [Kanban, Retrospectives, Opinion polls](/teaching/ddl/)*
-* Statistics
-* Software engineering
-* Computer networks
 
