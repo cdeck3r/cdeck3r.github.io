@@ -27,7 +27,7 @@ Lectures take place every term at the HHZ. In particular, the courses in the DIB
 
 #### Bachelor Program DIB "Digital Business" 
 
-* Mathematics
+* Mathematics, [updated in Winter 2026](/teaching/mathlecture)
 * Software Engineering
 * Internet of Things (IoT)
 * ... a few events on the topic of software modeling with state machines
