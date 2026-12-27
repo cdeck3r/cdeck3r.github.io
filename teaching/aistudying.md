@@ -30,12 +30,12 @@ The action plan lets you discover the next practical steps.
 
 We propose these three action moves to advance a study program torward the fully developed Stage 4 of AI-augmented Studying. 
 
-* From Stage 1 → Stage 4: Turn Scattered Pilots into Structure
+* **From Stage 1 → Stage 4:** Turn Scattered Pilots into Structure
   * Bundle what works: Document successful classroom experiments and share them as reusable templates across courses.
   * Set clear guardrails: Establish simple, program-wide rules on permitted AI use and citation to remove uncertainty for students and staff.
-* From Stage 2 → Stage 4: Catch Uncontrolled Tool Use with Guidance
+* **From Stage 2 → Stage 4:** Catch Uncontrolled Tool Use with Guidance
   * Rethink assessments: Shift away from easily automated text tasks toward process-based projects, oral defenses, and critical reviews of AI outputs.
   * Make AI literacy mandatory: Introduce foundational courses that train fact-checking, prompt strategy, and critical thinking before tools are used blindly.
-* From Stage 3 → Stage 4: Translate Theory into Everyday Practice
+* **From Stage 3 → Stage 4:** Translate Theory into Everyday Practice
   * Bring insights into core modules: Apply the ethical and strategic discussions from specialized AI profile courses directly inside regular subject classes.
   * Empower educators: Offer hands-on workshops so faculty feel confident using AI as an active teaching tool, not just a discussion topic.
