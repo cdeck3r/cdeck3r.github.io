@@ -1,218 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1040 644"
-     width="1040"
-     height="644"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="764"
+     height="622"
+     viewBox="0 0 764 622"
      preserveAspectRatio="xMidYMid meet"
      role="img"
-     aria-labelledby="diagram-title diagram-description">
+     aria-labelledby="title description">
 
-  <title id="diagram-title">
-    AI-augmented studies
-  </title>
-
-  <desc id="diagram-description">
-    Development of studies and student competencies through
-    the use of artificial intelligence from the start to the
-    end of studies.
+  <title id="title">Roadmap to Understanding</title>
+  <desc id="description">
+    The development of AI-augmented studies and student competencies
+    from the start to the end of studies.
   </desc>
 
   <defs>
-
-    <!-- Gelber Farbverlauf -->
     <linearGradient id="yellowGradient"
-                    x1="0%" y1="0%"
-                    x2="0%" y2="100%">
+                    x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#fff9d6"/>
       <stop offset="100%" stop-color="#ffed80"/>
     </linearGradient>
 
-    <!-- Grüner Farbverlauf -->
     <linearGradient id="greenGradient"
-                    x1="0%" y1="0%"
-                    x2="0%" y2="100%">
+                    x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#eafce3"/>
       <stop offset="100%" stop-color="#c1f5aa"/>
     </linearGradient>
 
-    <!-- Schlagschatten -->
     <filter id="shadow"
-            x="-20%"
-            y="-20%"
-            width="140%"
-            height="150%">
-      <feDropShadow dx="0"
-                    dy="3"
-                    stdDeviation="2.5"
-                    flood-color="#000000"
-                    flood-opacity="0.35"/>
+            x="-15%" y="-15%"
+            width="130%" height="140%"
+            color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha"
+                      stdDeviation="2.5"
+                      result="blur"/>
+      <feOffset in="blur"
+                dx="0" dy="3"
+                result="offsetBlur"/>
+      <feFlood flood-color="#000000"
+               flood-opacity="0.35"
+               result="shadowColor"/>
+      <feComposite in="shadowColor"
+                   in2="offsetBlur"
+                   operator="in"
+                   result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
 
-    <!-- Wiederverwendbares gelbes Rechteck -->
-    <rect id="studyBox"
-          width="295"
-          height="121"
-          rx="20"
-          ry="20"
-          fill="url(#yellowGradient)"
-          stroke="#ffb000"
-          stroke-width="1.2"
-          filter="url(#shadow)"/>
-
-    <!-- Wiederverwendbares grünes Achteck -->
-    <polygon id="studentBox"
-             points="
-               35,0
-               197,0
-               232,35
-               232,86
-               197,121
-               35,121
-               0,86
-               0,35
-             "
-             fill="url(#greenGradient)"
-             stroke="#70ad47"
-             stroke-width="1.2"
-             filter="url(#shadow)"/>
-
-    <!-- Typografie -->
     <style>
       text {
         font-family: Arial, Helvetica, sans-serif;
         font-size: 22px;
+        font-weight: 400;
       }
 
       .heading {
         fill: #4d4d4d;
         font-weight: 600;
         text-anchor: middle;
+        letter-spacing: -0.7px;
       }
 
       .row-label {
         fill: #4d4d4d;
         font-weight: 600;
         text-anchor: start;
+        letter-spacing: -0.7px;
       }
 
       .box-text {
         fill: #000000;
-        font-weight: 400;
         text-anchor: middle;
+        letter-spacing: -0.2px;
+      }
+
+      .studies-box {
+        fill: url(#yellowGradient);
+        stroke: #ffb000;
+        stroke-width: 1;
+        filter: url(#shadow);
+      }
+
+      .student-box {
+        fill: url(#greenGradient);
+        stroke: #70ad47;
+        stroke-width: 1.2;
+        stroke-linejoin: round;
+        filter: url(#shadow);
       }
     </style>
-
   </defs>
 
-  <!-- Hintergrund -->
-  <rect width="1040" height="644" fill="#ffffff"/>
+  <!-- Background -->
+  <rect width="764" height="622" fill="#ffffff"/>
 
-  <!-- ====================================== -->
-  <!-- Spaltenüberschriften                  -->
-  <!-- ====================================== -->
-
-  <g class="heading">
-    <text x="353" y="52">Studies</text>
-    <text x="853" y="59">Student</text>
+  <!-- Column headings -->
+  <g id="column-headings">
+    <text class="heading" x="287" y="39">Studies</text>
+    <text class="heading" x="628" y="39">Student</text>
   </g>
 
-  <!-- ====================================== -->
-  <!-- Zeile 1: Start of studies             -->
-  <!-- ====================================== -->
-
+  <!-- Start of studies -->
   <g id="start-of-studies">
 
-    <!-- Zeilenbeschriftung -->
-    <text class="row-label" x="25" y="170">
-      <tspan x="25" y="170">Start of</tspan>
-      <tspan x="25" y="200">studies</tspan>
+    <text class="row-label">
+      <tspan x="24" y="157">Start of</tspan>
+      <tspan x="24" y="187">studies</tspan>
     </text>
 
-    <!-- Studies -->
-    <use href="#studyBox" x="213.5" y="104.5"/>
+    <rect class="studies-box"
+          x="147.5" y="91.5"
+          width="295" height="121"
+          rx="20" ry="20"/>
 
-    <text class="box-text" x="361" y="159">
-      <tspan x="361" y="159">Learning to use AI for</tspan>
-      <tspan x="361" y="187">studies</tspan>
+    <text class="box-text">
+      <tspan x="295" y="146">Learning to use AI for</tspan>
+      <tspan x="295" y="174">studies</tspan>
     </text>
 
-    <!-- Student -->
-    <use href="#studentBox" x="781.5" y="104.5"/>
+    <polygon class="student-box"
+             points="
+               546,91.5
+               707,91.5
+               742.5,127
+               742.5,177
+               707,212.5
+               546,212.5
+               510.5,177
+               510.5,127
+             "/>
 
-    <text class="box-text" x="897.5" y="173">
-      I use more AI
-    </text>
+    <text class="box-text" x="626.5" y="160">I use more AI</text>
 
   </g>
 
-  <!-- ====================================== -->
-  <!-- Zeile 2: During studies               -->
-  <!-- ====================================== -->
-
+  <!-- During studies -->
   <g id="during-studies">
 
-    <!-- Zeilenbeschriftung -->
-    <text class="row-label" x="25" y="355">
-      <tspan x="25" y="355">During</tspan>
-      <tspan x="25" y="385">studies</tspan>
+    <text class="row-label">
+      <tspan x="24" y="342">During</tspan>
+      <tspan x="24" y="372">studies</tspan>
     </text>
 
-    <!-- Studies -->
-    <use href="#studyBox" x="213.5" y="300"/>
+    <rect class="studies-box"
+          x="147.5" y="286.5"
+          width="295" height="122"
+          rx="20" ry="20"/>
 
-    <text class="box-text" x="361" y="355">
-      <tspan x="361" y="355">Traditional studies evolve</tspan>
-      <tspan x="361" y="383">into AI-augmented studies</tspan>
+    <text class="box-text">
+      <tspan x="295" y="342">Traditional studies evolve</tspan>
+      <tspan x="295" y="370">into AI-augmented studies</tspan>
     </text>
 
-    <!-- Student -->
-    <use href="#studentBox" x="781.5" y="301.5"/>
+    <polygon class="student-box"
+             points="
+               546,288.5
+               707,288.5
+               742.5,324.5
+               742.5,374.5
+               707,409.5
+               546,409.5
+               510.5,374.5
+               510.5,324.5
+             "/>
 
-    <text class="box-text" x="897.5" y="356">
-      <tspan x="897.5" y="356">I achieve more</tspan>
-      <tspan x="897.5" y="384">with AI</tspan>
+    <text class="box-text">
+      <tspan x="626.5" y="343">I achieve more</tspan>
+      <tspan x="626.5" y="371">with AI</tspan>
     </text>
 
   </g>
 
-  <!-- ====================================== -->
-  <!-- Zeile 3: End of studies               -->
-  <!-- ====================================== -->
-
+  <!-- End of studies -->
   <g id="end-of-studies">
 
-    <!-- Zeilenbeschriftung -->
-    <text class="row-label" x="28" y="564">
-      <tspan x="28" y="564">End of</tspan>
-      <tspan x="28" y="594">studies</tspan>
+    <text class="row-label">
+      <tspan x="27" y="551">End of</tspan>
+      <tspan x="27" y="581">studies</tspan>
     </text>
 
-    <!-- Studies -->
-    <use href="#studyBox" x="213.5" y="500.5"/>
+    <rect class="studies-box"
+          x="147.5" y="487.5"
+          width="295" height="120"
+          rx="20" ry="20"/>
 
-    <text class="box-text" x="361" y="555">
-      <tspan x="361" y="555">Leads to the development of</tspan>
-      <tspan x="361" y="583">AI-augmented skills.</tspan>
+    <text class="box-text">
+      <tspan x="295" y="542" textLength="277" lengthAdjust="spacingAndGlyphs">Leads to the development of</tspan>
+      <tspan x="295" y="570">AI-augmented skills.</tspan>
     </text>
 
-    <!-- Student -->
-    <polygon points="
-               822,500.5
-               978,500.5
-               1013.5,536
-               1013.5,586.5
-               978,621.5
-               822,621.5
-               786.5,586.5
-               786.5,536
-             "
-             fill="url(#greenGradient)"
-             stroke="#70ad47"
-             stroke-width="1.2"
-             filter="url(#shadow)"/>
+    <polygon class="student-box"
+             points="
+               551,487.5
+               707,487.5
+               742.5,523
+               742.5,573
+               707,608.5
+               551,608.5
+               515.5,573
+               515.5,523
+             "/>
 
-    <text class="box-text" x="900" y="555">
-      <tspan x="900" y="555">I am more</tspan>
-      <tspan x="900" y="583">competitive with AI</tspan>
+    <text class="box-text">
+      <tspan x="629" y="542">I am more</tspan>
+      <tspan x="629" y="570">competitive with AI</tspan>
     </text>
 
   </g>
