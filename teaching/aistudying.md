@@ -2,7 +2,8 @@
 layout: page
 title: AI-Augmented Studying 
 subtitle: Developing AI-augmented skills
-share-img: "https://pixabay.com/get/g06c83df6b3846e31bebad5888a454402ce7e5e2141f9734d93567f3ae563bd20a526e5724e4b387c8c3f6154f2fec818_640.jpg"
+bigimg:
+  - "/img/ai-augmented_studying_hero.jpg" : "AI generated"
 ---
 
 **Synopsis:** We need to transition from studying with AI to developing AI-augmented skills.
