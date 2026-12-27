@@ -2,6 +2,8 @@
 layout: page
 title: Self-directed Learning Experience
 subtitle: ChatGPT for Personal Tutoring Process
+bigimg:
+  - "/img/gpttutor_hero.jpg" : "AI generated"
 ---
 
 **Synopsis:** Students independently design the process for reviewing lectures and learning the course content.
