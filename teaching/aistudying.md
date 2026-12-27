@@ -13,12 +13,22 @@ AI is reshaping how students learn. Students progressively develop their ability
 
 ![Development of AI-augmented studies and student competencies]({{ '/img/ai-augmented-studies.svg' | relative_url }})
 
-## AI-augmented Studying vs. Klassisches Lernen
+## Traditional Learning vs AI-augmented Studying
 
-Punchlines:
-* Bessere Ergebnisse durch kompetente Gestaltung der Mensch-KI-Zusammenarbeit
-* AI-augmented studying führt zur Ausbildung von AI-augmented skills
+The integration of AI into higher education changes what it means to learn successfully. The following table compares   knowledge acquisition by tradtional menas with AI-augmented studying.
 
+| Traditional Learning | AI-augmented Studying |
+|:---------------------|:----------------------|
+| Focus on individual performance | Human-AI collaboration |
+| Developing knowledge on your own | Structuring and expanding knowledge using AI |
+| Learning = recap information | Learning = improving problem solving |
+| Assessment: final result | Assessment: process + AI use |
+| &nbsp; | &nbsp; |
+| **Goal:** I can do this on my own | **Goal:** I achieve more with AI |
+
+Consequences:
+* Better outcomes through the skillful design of human-AI collaboration.
+* AI-augmented studying leads to the development of AI-augmented skills.
 
 ## Strategy Matrix and Action Plan
 
