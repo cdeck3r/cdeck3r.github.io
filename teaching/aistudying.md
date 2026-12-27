@@ -9,7 +9,9 @@ share-img: "https://pixabay.com/get/g06c83df6b3846e31bebad5888a454402ce7e5e2141f
 
 ## Roadmap of Understanding
 
-AI is reshaping how students learn. The next step is to enable student in developing AI-augmented skills.
+AI is reshaping how students learn. Students progressively develop their ability to use artificial intelligence throughout their studies, acquire AI-augmented skills and finally become more competetive using AI.
+
+![Development of AI-augmented studies and student competencies]({{ '/img/ai-augmented-studies.svg' | relative_url }})
 
 ## AI-augmented Studying vs. Klassisches Lernen
 
