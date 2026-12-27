@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Self-directed Learning Experience
-subtitle: ChatGPT for Personal Tutoring Process
+subtitle: ChatGPT for Personal Tutoring
 bigimg:
   - "/img/gpttutor_hero.jpg" : "AI generated"
 ---
@@ -38,7 +38,7 @@ ChatGPT then generates a multiple-choice question. Students select an answer and
 As a lecturer, I can forbid students from uploading lecture materials to platforms like ChatGPT.
 They will likely do it anyway. Therefore, I recommend preparing the materials in such a way that they can be uploaded.
 
-## Supplemental Methods
+## Supplemental Instruments
 
 I introduced and demonstrated the approach only once, at the beginning of the semester. To encourage regular use, I introduced a Prompt Wiki and checklists. Both were intended to help students make the approach a lasting part of their independent learning routine.
 
