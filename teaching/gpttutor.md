@@ -6,7 +6,7 @@ bigimg:
   - "/img/gpttutor_hero.jpg" : "AI generated"
 ---
 
-**Synopsis:** Students independently design the process for reviewing lectures and learning the course content.
+**Synopsis:** Students independently design the process for reviewing lectures and learning the course content. This is an example for _Stage 1: Unstructured Experiments & Pilots_ in the [AI-Augmented Studying matrix](/teaching/aistudying/#strategy-matrix-and-action-plan).
 
 ## Personal Tutor Approach
 
